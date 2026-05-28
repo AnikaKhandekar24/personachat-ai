@@ -1,0 +1,23 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="128" height="128" rx="32" fill="#020617"/>
+  <rect x="5" y="5" width="118" height="118" rx="29" fill="url(#paint0_radial)"/>
+  <path d="M29 43C29 33.0589 37.0589 25 47 25H81C90.9411 25 99 33.0589 99 43V65C99 74.9411 90.9411 83 81 83H64.9806L46.776 99.3841C44.1987 101.704 40.0971 99.8757 40.0971 96.4089V82.1028C33.7351 79.4339 29 73.1396 29 65V43Z" fill="url(#paint1_linear)" fill-opacity="0.92"/>
+  <path d="M47.75 52.25C47.75 47.8317 51.3317 44.25 55.75 44.25H72.25C76.6683 44.25 80.25 47.8317 80.25 52.25C80.25 56.6683 76.6683 60.25 72.25 60.25H55.75C51.3317 60.25 47.75 56.6683 47.75 52.25Z" fill="#020617" fill-opacity="0.84"/>
+  <path d="M48 69.25H80" stroke="#F8FAFC" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="50" cy="52" r="4" fill="#67E8F9"/>
+  <circle cx="64" cy="52" r="4" fill="#E879F9"/>
+  <circle cx="78" cy="52" r="4" fill="#F9A8D4"/>
+  <path d="M24 33L18 23M104 96L112 106M103 25L112 17M21 96L12 104" stroke="white" stroke-opacity="0.45" stroke-width="4" stroke-linecap="round"/>
+  <defs>
+    <radialGradient id="paint0_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(34 20) rotate(47.4896) scale(126.969)">
+      <stop stop-color="#22D3EE" stop-opacity="0.42"/>
+      <stop offset="0.45" stop-color="#A855F7" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#EC4899" stop-opacity="0.26"/>
+    </radialGradient>
+    <linearGradient id="paint1_linear" x1="29" y1="25" x2="98.4469" y2="99.1493" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67E8F9"/>
+      <stop offset="0.48" stop-color="#C084FC"/>
+      <stop offset="1" stop-color="#F9A8D4"/>
+    </linearGradient>
+  </defs>
+</svg>
