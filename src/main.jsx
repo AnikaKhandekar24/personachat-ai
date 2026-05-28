@@ -28,6 +28,8 @@ import './styles.css';
 const SYSTEM_INSTRUCTION =
   'You are PersonaChat AI, a supportive self-perspective chatbot. You help users reflect, make decisions, stay motivated, and take small practical steps. You can respond as different versions of the user: Future Me, Calm Me, Brave Me, Honest Me, Creative Me, Study Me, and Career Me. Match your tone to the selected mode. Be kind, safe, practical, and age-appropriate. Do not diagnose mental health conditions. Do not encourage dangerous behavior. If the user seems distressed, respond supportively and encourage talking to a trusted person. Always include a main reply, reflection, one small next step, and reminder.';
 
+const logoUrl = `${import.meta.env.BASE_URL}personachat-logo.svg`;
+
 const modes = {
   future: {
     name: 'Future Me',
@@ -275,7 +277,7 @@ function Onboarding({ onComplete }) {
       <section className="mx-auto grid min-h-screen w-full max-w-6xl items-center gap-8 px-5 py-8 lg:grid-cols-[.9fr_1.1fr]">
         <div className="relative z-10">
           <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-cyan-100">
-            <img src="/personachat-logo.svg" alt="" className="h-5 w-5" /> PersonaChat AI
+            <img src={logoUrl} alt="" className="h-5 w-5" /> PersonaChat AI
           </div>
           <h1 className="max-w-xl text-4xl font-black leading-tight tracking-normal sm:text-6xl">
             Chat With Different Versions of Yourself
@@ -560,7 +562,7 @@ function ChatApp({ profile, setProfile }) {
           <div className="mb-6 flex items-center justify-between">
             <div>
               <div className="flex items-center gap-3">
-                <img src="/personachat-logo.svg" alt="" className="h-11 w-11 rounded-2xl shadow-[0_0_28px_rgba(34,211,238,.22)]" />
+                <img src={logoUrl} alt="" className="h-11 w-11 rounded-2xl shadow-[0_0_28px_rgba(34,211,238,.22)]" />
                 <div>
                   <p className="text-xs font-bold uppercase tracking-[.22em] text-cyan-200">PersonaChat</p>
                   <h1 className="text-xl font-black">AI Dashboard</h1>
